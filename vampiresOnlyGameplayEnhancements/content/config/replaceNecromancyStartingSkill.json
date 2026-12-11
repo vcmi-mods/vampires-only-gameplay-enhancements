@@ -273,9 +273,8 @@
 		"specialty" : {
 			"bonuses" : {
 				"forgetfulness" : {
-					"type" : "SPECIAL_SPELL_LEV",
+					"type" : "SPECIAL_SPELL_SCALING",
 					"subtype" : "spell.forgetfulness",
-					"updater" : "TIMES_HERO_LEVEL",
 					"val" : 3
 				}
 			}
